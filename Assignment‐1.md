@@ -9,9 +9,16 @@
 ![image](https://github.com/user-attachments/assets/5a6a3294-af09-419a-9fa1-0ec75856b628)
 
 
-## `docker build -t 22it046-personal-api .`
+##  Creating docker image:
+
+`docker build -t 22it046-personal-api .`
 
 ![image](https://github.com/user-attachments/assets/62a6910d-ff32-4e46-92e8-2b8bb19da377)
+
+## dockerhub showing docker image:
+
+![image](https://github.com/user-attachments/assets/3952326c-1256-499b-8d63-810b1d0783f2)
+
 
 ## Verifying docker images:
 
