@@ -22,3 +22,9 @@
 `docker run -d -p 5550:5000 22it046-personal-api`
 
 ![image](https://github.com/user-attachments/assets/c5ce5336-347a-4320-9603-05c291762df0)
+
+## Pushing image to DockerHub:
+
+`docker push sathyapm1006/22it046-personal-api:latest`
+
+![image](https://github.com/user-attachments/assets/d54289d5-d14b-4988-bc39-7c0e61868c0f)
