@@ -68,4 +68,4 @@
 
 ## Creating docker file for ml-model.py:
 
-![image](https://github.com/user-attachments/assets/1c9ab8da-e224-4612-aa4f-ffe4f2914f52)
+![image](https://github.com/user-attachments/assets/329a3539-e5af-493c-93cc-669f4e459f59)
