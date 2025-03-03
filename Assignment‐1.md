@@ -42,3 +42,9 @@
 ## To pull:
 
 ![image](https://github.com/user-attachments/assets/feef8b77-3c57-4fa2-b456-db17baa29a4a)
+
+# 4) Write Dockerfile for the python file ml-model.py. Create image and push to DockerHub:
+
+## Creating docker file for ml-model.py:
+
+![image](https://github.com/user-attachments/assets/1c9ab8da-e224-4612-aa4f-ffe4f2914f52)
