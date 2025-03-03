@@ -12,3 +12,7 @@
 ## `docker build -t 22it046-personal-api .`
 
 ![image](https://github.com/user-attachments/assets/62a6910d-ff32-4e46-92e8-2b8bb19da377)
+
+## Verifying docker images:
+
+![image](https://github.com/user-attachments/assets/7b95a3fa-fb9c-4993-9fea-3639d6038b15)
