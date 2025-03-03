@@ -28,3 +28,17 @@
 `docker push sathyapm1006/22it046-personal-api:latest`
 
 ![image](https://github.com/user-attachments/assets/d54289d5-d14b-4988-bc39-7c0e61868c0f)
+
+# 3) Get your friend's docker image and create a compose.yml and add the screenshots and commands here.
+
+## Testing friend's image:
+
+![image](https://github.com/user-attachments/assets/26ed19ab-497b-4de9-991c-961037d4deec)
+
+## compose.yml file:
+
+![image](https://github.com/user-attachments/assets/959100c7-176f-4adc-a9f4-64f30691ecd6)
+
+## To pull:
+
+![image](https://github.com/user-attachments/assets/feef8b77-3c57-4fa2-b456-db17baa29a4a)
