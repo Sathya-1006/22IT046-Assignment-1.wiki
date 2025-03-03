@@ -30,6 +30,20 @@
 
 ![image](https://github.com/user-attachments/assets/c5ce5336-347a-4320-9603-05c291762df0)
 
+## Testing the docker container:
+
+### `http://localhost:5550/name`
+
+![image](https://github.com/user-attachments/assets/1e7eddf0-0297-4ac1-bc19-f0367e2d58b6)
+
+### `http://localhost:5550/department`
+
+![image](https://github.com/user-attachments/assets/d2dced5c-0cf9-4904-85bc-975849b8287d)
+
+### `http://localhost:5550/register_number`
+
+![image](https://github.com/user-attachments/assets/23ef76b3-ed53-4184-955f-c32c9476fd9f)
+
 ## Pushing image to DockerHub:
 
 `docker push sathyapm1006/22it046-personal-api:latest`
