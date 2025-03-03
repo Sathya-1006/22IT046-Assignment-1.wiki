@@ -16,3 +16,9 @@
 ## Verifying docker images:
 
 ![image](https://github.com/user-attachments/assets/7b95a3fa-fb9c-4993-9fea-3639d6038b15)
+
+## Creating and running container:
+
+`docker run -d -p 5550:5000 22it046-personal-api`
+
+![image](https://github.com/user-attachments/assets/c5ce5336-347a-4320-9603-05c291762df0)
