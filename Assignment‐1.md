@@ -80,3 +80,7 @@
 ## Pushing image to dockerhub:
 
 ![image](https://github.com/user-attachments/assets/25d5577d-0754-49cc-bcfc-20e9f1f207e2)
+
+## Image in DockerHub:
+
+![image](https://github.com/user-attachments/assets/8d8c9a26-746c-4d6a-84d3-b7271e35ceec)
