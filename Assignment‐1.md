@@ -69,3 +69,11 @@
 ## Creating docker file for ml-model.py:
 
 ![image](https://github.com/user-attachments/assets/329a3539-e5af-493c-93cc-669f4e459f59)
+
+## Creating a Docker image for ml-model.py:
+
+`docker build -t sathyapm1006/22it046-ml-model -f Docker-ml .`
+
+![image](https://github.com/user-attachments/assets/97e8bb54-e76b-446e-af4c-a3b7a0d8c544)
+
+ 
