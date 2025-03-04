@@ -84,3 +84,9 @@
 ## Image in DockerHub:
 
 ![image](https://github.com/user-attachments/assets/8d8c9a26-746c-4d6a-84d3-b7271e35ceec)
+
+## Pulling friend's image:
+
+`docker compose up -d`
+
+![image](https://github.com/user-attachments/assets/9228f9e2-942a-4054-925a-c9a534838067)
