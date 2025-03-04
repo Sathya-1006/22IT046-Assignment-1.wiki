@@ -77,3 +77,6 @@
 ![image](https://github.com/user-attachments/assets/97e8bb54-e76b-446e-af4c-a3b7a0d8c544)
 
  
+## Pushing image to dockerhub:
+
+![image](https://github.com/user-attachments/assets/25d5577d-0754-49cc-bcfc-20e9f1f207e2)
