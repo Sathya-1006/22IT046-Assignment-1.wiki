@@ -90,3 +90,12 @@
 `docker compose up -d`
 
 ![image](https://github.com/user-attachments/assets/9228f9e2-942a-4054-925a-c9a534838067)
+
+## 4) Add your DockerHub username:
+
+`sathyapm1006`
+
+# 5) Add your DockerHub Repo screenshot with 2 images:
+
+![image](https://github.com/user-attachments/assets/fa3079bf-ce46-4a1f-87ce-f1b5d2102deb)
+
